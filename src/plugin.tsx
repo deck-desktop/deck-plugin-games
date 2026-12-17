@@ -53,3 +53,6 @@ export function PaneView() {
 }
 
 export { dispose } from "./store";
+
+// Its tab on Deck's phone app: the same games, played by touch (mobile/Mobile.tsx).
+export { Mobile } from "./mobile/Mobile";
